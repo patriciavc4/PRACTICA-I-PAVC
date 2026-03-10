@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;body&gt;</title>
+</head>
+<body>
+<h1><code>&lt;body&gt;</code></h1>
+
+<nav>
+    <button onclick="location.href='/'">Inicio</button>
+    <button onclick="location.href='/head'">Anterior</button>
+    <button onclick="location.href='/p'">Siguiente</button>
+</nav>
+
+<h3>Descripción</h3>
+
+<p>La etiqueta <strong>&lt;body&gt;</strong> representa el contenido de un documento HTML.
+    Dentro de esta etiqueta se colocan textos, imágenes, enlaces, tablas, formularios y
+    otros elementos que el usuario puede ver e interactuar en el navegador.</p>
+
+<h3>Sintaxis y Código</h3>
+<pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;title&gt;Título de la página web&lt;/title&gt;
+    &lt;/head&gt;
+    <mark>&lt;body&gt;</mark>
+        <mark>&lt;h1&gt;Ejemplo &lt;body&gt; &lt;/h1&gt;</mark>
+        <mark>&lt;p&gt;Contenido de la página web&lt;/p&gt;</mark>
+    <mark>&lt;/body&gt;</mark>
+    &lt;/html&gt;
+</code></pre>
+
+<h3>Ejemplo Renderizado</h3>
+<div>
+    <iframe width="400" height="150"
+            srcdoc="
+            <!DOCTYPE html>
+            <html>
+            <head>
+                <title>Título de la página web</title>
+            </head>
+            <body>
+                <h1>Ejemplo &amp;lt;body&amp;gt;</h1>
+                <p>Contenido de la página web</p>
+            </body>
+            </html>">
+    </iframe>
+</div>
+</body>
+</html>

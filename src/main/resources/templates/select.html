@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;select&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;select&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/button'">Anterior</button>
+        <button onclick="location.href='/audio'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;select&gt;</strong> se utiliza para crear un menú desplegable
+        que permite al usuario seleccionar una opción de una lista.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de select&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;label for="opciones"&gt;Elige una opcion:&lt;/label&gt;
+        <mark>&lt;select id="opciones" name="opciones"&gt;</mark>
+            <mark>&lt;option value="Opción1"&gt;Opción1&lt;/option&gt;</mark>
+            <mark>&lt;option value="Opción2"&gt;Opción2&lt;/option&gt;</mark>
+            <mark>&lt;option value="Opción3"&gt;Opción3&lt;/option&gt;</mark>
+        <mark>&lt;/select&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+        </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+    <div>
+        <iframe width="400" height="100"
+                srcdoc="
+                    <!DOCTYPE html>
+                    <html>
+                    <head>
+                        <title>Ejemplo &lt;select&gt;</title>
+                    </head>
+                    <body>
+                        <label for='opciones'>Elige una opción:</label>
+                        <select id='opciones' name='opciones'>
+                            <option value='Opción1'>Opción1</option>
+                            <option value='Opción2'>Opción2</option>
+                            <option value='Opción3'>Opción3</option>
+                        </select>
+                    </body>
+                    </html>">
+        </iframe>
+    </div>
+</body>
+</html>

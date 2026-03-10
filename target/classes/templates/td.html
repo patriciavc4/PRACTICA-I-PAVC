@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;td&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;td&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/tr'">Anterior</button>
+        <button onclick="location.href='/th'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;td&gt;</strong> define una celda de datos dentro de una fila de una tabla HTML.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de td&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;table border="1"&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Encabezado1&lt;/th&gt;
+                &lt;th&gt;Encabezado2&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                <mark>&lt;td&gt;Elemento1&lt;/td&gt;</mark>
+                <mark>&lt;td&gt;Elemento2&lt;/td&gt;</mark>
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                <mark>&lt;td&gt;Elemento3&lt;/td&gt;</mark>
+                <mark>&lt;td&gt;Elemento4&lt;/td&gt;</mark>
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+        </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                    <!DOCTYPE html>
+                    <html>
+                    <head>
+                        <title>Ejemplo &lt;td&gt;</title>
+                    </head>
+                    <body>
+                        <table border='1'>
+                            <tr>
+                                <th>Encabezado1</th>
+                                <th>Encabezado2</th>
+                            </tr>
+                            <tr>
+                                <td>Elemento1</td>
+                                <td>Elemento2</td>
+                            </tr>
+                            <tr>
+                                <td>Elemento3</td>
+                                <td>Elemento4</td>
+                            </tr>
+                        </table>
+                    </body>
+                    </html>">
+        </iframe>
+    </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;video&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;video&gt;</code></h1>
+
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/audio'">Anterior</button>
+        <button onclick="location.href='/header'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;video&gt;</strong> se utiliza para reproducir contenido de video en la página web.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de video&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        <mark>&lt;video width="380" controls&gt;</mark>
+           <mark> &lt;source src='videohtml.mp4' type='video/mp4'&gt;</mark>
+        <mark>&lt;/video&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="240"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Ejemplo &lt;video&gt;</title>
+                </head>
+                <body>
+                <video width='380' controls>
+                    <source src='videohtml.mp4' type='video/mp4'>
+                </video>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>

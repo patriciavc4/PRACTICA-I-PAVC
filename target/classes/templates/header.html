@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;header&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;header&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/video'">Anterior</button>
+        <button onclick="location.href='/footer'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;header&gt;</strong> representa un encabezado de página o de sección.
+        Normalmente contiene títulos, logotipos, menús de navegación u otra información.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de header&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        <mark>&lt;header&gt;</mark>
+            <mark>&lt;h1&gt;Mi Sitio Web&lt;/h1&gt;</mark>
+            <mark>&lt;nav&gt;</mark>
+               <mark> &lt;a href='javascript:void(0)'&gt;Inicio&lt;/a&gt; |</mark>
+                <mark>&lt;a href='javascript:void(0)'&gt;Acerca de&lt;/a&gt; |</mark>
+                <mark>&lt;a href='javascript:void(0)'&gt;Contacto&lt;/a&gt;</mark>
+            <mark>&lt;/nav&gt;</mark>
+        <mark>&lt;/header&gt;</mark>
+        &lt;p&gt;Contenido de la página&lt;/p&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Ejemplo &lt;header&gt;</title>
+                </head>
+                <body>
+                    <header>
+                        <h1>Mi Sitio Web</h1>
+                        <nav>
+                            <a href='javascript:void(0)'>Inicio</a> |
+                            <a href='javascript:void(0)'>Acerca de</a> |
+                            <a href='javascript:void(0)'>Contacto</a>
+                        </nav>
+                    </header>
+                    <p>Contenido de la página</p>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>

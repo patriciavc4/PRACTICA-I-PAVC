@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;section&gt;</title>
+</head>
+<body>
+
+    <h1><code>&lt;section&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/footer'">Anterior</button>
+        <button onclick="location.href='/article'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;section&gt;</strong> define secciones de contenido dentro de un documento HTML.
+        Se utiliza para agrupar contenido relacionado.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de section&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        <mark>&lt;section&gt;</mark>
+            <mark>&lt;h2&gt;Sección1&lt;/h2&gt;</mark>
+            <mark>&lt;p&gt;Contenido de la sección 1&lt;/p&gt;</mark>
+        <mark>&lt;/section&gt;</mark>
+        <mark>&lt;section&gt;</mark>
+            <mark>&lt;h2&gt;Sección2&lt;/h2&gt;</mark>
+            <mark>&lt;p&gt;Contenido de la sección 2&lt;/p&gt;</mark>
+        <mark>&lt;/section&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="200"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Ejemplo &lt;section&gt;</title>
+                </head>
+                <body>
+                    <section>
+                        <h2>Sección1</h2>
+                        <p>Contenido de la sección 1</p>
+                    </section>
+                    <section>
+                        <h2>Sección2</h2>
+                        <p>Contenido de la sección 2</p>
+                    </section>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;audio&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;audio&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/select'">Anterior</button>
+        <button onclick="location.href='/video'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;audio&gt;</strong> se utiliza para reproducir contenido de audio en la página web.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de audio&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        <mark>&lt;audio controls&gt;</mark>
+            <mark>&lt;source src='aprenderaprogramar.mp3' type='audio/mpeg'&gt;</mark>
+        <mark>&lt;/audio&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="120"
+                srcdoc="
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Ejemplo &lt;audio&gt;</title>
+    </head>
+    <body>
+    <audio controls>
+        <source src='aprenderaprogramar.mp3' type='audio/mpeg'>
+    </audio>
+    </body>
+    </html>">
+        </iframe>
+    </div>
+
+</body>
+</html>

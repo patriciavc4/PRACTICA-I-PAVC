@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;button&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;button&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/label'">Anterior</button>
+        <button onclick="location.href='/select'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;button&gt;</strong> se utiliza para crear botones interactivos
+        que el usuario puede pulsar para realizar acciones.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de button&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        <mark>&lt;button type="button"&gt;Click aquí&lt;/button&gt;&lt;br&gt;&lt;br&gt;</mark>
+        <mark>&lt;button type="submit"&gt;Enviar&lt;/button&gt;&lt;br&gt;&lt;br&gt;</mark>
+        <mark>&lt;button type="reset"&gt;Restablecer&lt;/button&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+        </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                    <!DOCTYPE html>
+                    <html>
+                    <head>
+                        <title>Ejemplo &lt;button&gt;</title>
+                    </head>
+                    <body>
+                        <button type='button'>Click aquí</button><br><br>
+                        <button type='submit'>Enviar</button><br><br>
+                        <button type='reset'>Restablecer</button>
+                    </body>
+                    </html>">
+        </iframe>
+    </div>
+</body>
+</html>

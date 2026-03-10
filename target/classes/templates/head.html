@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Estructura - head</title>
+</head>
+<body>
+    <h1><code>&lt;head&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/html'">Anterior</button>
+        <button onclick="location.href='/body'">Siguiente</button>
+    </nav>
+    <h3>Descripción</h3>
+
+    <p>La etiqueta <strong>&lt;head&gt;</strong> contiene información sobre el documento HTML,
+        como el título de la página, metadatos, enlaces a hojas de estilo y scripts.
+        El contenido dentro de esta etiqueta generalmente no se muestra directamente
+        en la página.</p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    <mark>&lt;head&gt;</mark>
+        <mark>&lt;meta charset="UTF-8"&gt;</mark>
+        <mark>&lt;title&gt;Título de la página web&lt;/title&gt;</mark>
+    <mark>&lt;/head&gt;</mark>
+    &lt;body&gt;
+        &lt;h1&gt;Ejemplo &lt;head&lt;/h1&gt;
+        &lt;p&gt;Contenido de la página web&lt;/p&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <meta charset='UTF-8'>
+                    <title>Título de la página web</title>
+                </head>
+                <body>
+                    <h1>Ejemplo &amp;lt;head&amp;gt;</h1>
+                    <p>Contenido de la página web</p>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+
+</body>
+</html>

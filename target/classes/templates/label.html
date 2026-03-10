@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;label&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;label&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/input'">Anterior</button>
+        <button onclick="location.href='/button'">Siguiente</button>
+    </nav>
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;label&gt;</strong> se utiliza para asociar un texto descriptivo
+        a un elemento de formulario, como un input.
+    </p>
+    <h3>Sintaxis y Código</h3>
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de label&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;form&gt;
+            <mark>&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;</mark>
+            &lt;input type="text" id="nombre" name="nombre"&gt;&lt;br&gt;&lt;br&gt;
+            <mark>&lt;label for="edad"&gt;Edad:&lt;/label&gt;</mark>
+            &lt;input type="number" id="edad" name="edad" min="0" max="130"&gt;&lt;br&gt;&lt;br&gt;
+            &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+        </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+    <div>
+        <iframe width="400" height="120"
+                srcdoc="
+                    <!DOCTYPE html>
+                    <html>
+                    <head>
+                        <title>Ejemplo &lt;label&gt;</title>
+                    </head>
+                    <body>
+                        <form>
+                            <label for='nombre'>Nombre:</label>
+                            <input type='text' id='nombre' name='nombre'><br><br>
+                            <label for='edad'>Edad:</label>
+                            <input type='number' id='edad' name='edad' min='0' max='130'><br><br>
+                            <button type='submit'>Enviar</button>
+                        </form>
+                    </body>
+                    </html>">
+        </iframe>
+    </div>
+</body>
+</html>

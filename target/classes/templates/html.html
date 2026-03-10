@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;html&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;html&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/nav'">Anterior</button>
+        <button onclick="location.href='/head'">Siguiente</button>
+    </nav>
+    <h3>Descripción</h3>
+    <p>La etiqueta <strong>&lt;html&gt;</strong> representa la raíz de un documento HTML.
+        Todos los demás elementos de la página deben estar contenidos dentro de esta etiqueta.</p>
+
+    <h3>Sintaxis y Código</h3>
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    <mark>&lt;html lang="es"&gt;</mark>
+    &lt;head&gt;
+        &lt;title&gt;Título de la página web&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Ejemplo &lt;html&gt;&lt;/h1&gt;
+        &lt;p&gt;Contenido de la página web&lt;/p&gt;
+    &lt;/body&gt;
+    <mark>&lt;/html&gt;</mark>
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Título de la página web</title>
+                </head>
+                <body>
+                    <h1>Ejemplo &amp;lt;html&amp;gt;</h1>
+                    <p>Contenido de la página web</p>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>

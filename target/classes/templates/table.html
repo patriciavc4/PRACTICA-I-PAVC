@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;table&gt;</title>
+</head>
+<body>
+
+    <h1><code>&lt;table&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/li'">Anterior</button>
+        <button onclick="location.href='/tr'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;table&gt;</strong> se utiliza para crear tablas en HTML.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de tabla&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        <mark>&lt;table border='1'&gt;</mark>
+            <mark>&lt;tr&gt;</mark>
+                <mark>&lt;th&gt;Encabezado1&lt;/th&gt;</mark>
+                <mark>&lt;th&gt;Encabezado2&lt;/th&gt;</mark>
+            <mark>&lt;/tr&gt;</mark>
+            <mark>&lt;tr&gt;</mark>
+                <mark>&lt;td&gt;Elemento1&lt;/td&gt;</mark>
+                <mark>&lt;td&gt;Elemento2&lt;/td&gt;</mark>
+            <mark>&lt;/tr&gt;</mark>
+            <mark>&lt;tr&gt;</mark>
+                <mark>&lt;td&gt;Elemento3&lt;/td&gt;</mark>
+                <mark>&lt;td&gt;Elemento4&lt;/td&gt;</mark>
+            <mark>&lt;/tr&gt;</mark>
+        <mark>&lt;/table&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Ejemplo &lt;table&gt;</title>
+                </head>
+                <body>
+                    <table border='1'>
+                        <tr>
+                            <th>Encabezado1</th>
+                            <th>Encabezado2</th>
+                        </tr>
+                        <tr>
+                            <td>Elemento1</td>
+                            <td>Elemento2</td>
+                        </tr>
+                        <tr>
+                            <td>Elemento3</td>
+                            <td>Elemento4</td>
+                        </tr>
+                    </table>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;footer&gt;</title>
+</head>
+<body>
+
+    <h1><code>&lt;footer&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/header'">Anterior</button>
+        <button onclick="location.href='/section'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;footer&gt;</strong> representa el pie de página de un documento o sección.
+        Normalmente contiene información de contacto, derechos de autor, enlaces adicionales u otra información.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de footer&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;p&gt;Contenido de la página&lt;/p&gt;
+        <mark>&lt;footer&gt;</mark>
+            <mark>&lt;nav&gt;</mark>
+               <mark> &lt;a href="javascript:void(0)"&gt;Privacidad&lt;/a&gt; |</mark>
+                <mark>&lt;a href="javascript:void(0)"&gt;Términos&lt;/a&gt; |</mark>
+                <mark>&lt;a href="javascript:void(0)"&gt;Contacto&lt;/a&gt;</mark>
+            <mark>&lt;/nav&gt;</mark>
+        <mark>&lt;/footer&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Ejemplo &lt;footer&gt;</title>
+                </head>
+                <body>
+                    <p>Contenido de la página</p>
+                    <footer>
+                        <nav>
+                            <a href='javascript:void(0)'>Privacidad</a> |
+                            <a href='javascript:void(0)'>Términos</a> |
+                            <a href='javascript:void(0)'>Contacto</a>
+                        </nav>
+                    </footer>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>

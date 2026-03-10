@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;nav&gt;</title>
+</head>
+<body>
+
+    <h1><code>&lt;nav&gt;</code></h1>
+
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/article'">Anterior</button>
+        <button onclick="location.href='/html'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;nav&gt;</strong> define una sección de navegación dentro de un documento HTML,
+        normalmente contiene enlaces a otras partes de la página.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;meta charset="UTF-8"&gt;
+        &lt;title&gt;Ejemplo de nav&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        <mark>&lt;nav&gt;</mark>
+            <mark>&lt;a href="javascript:void(0)"&gt;Inicio&lt;/a&gt; |</mark>
+            <mark>&lt;a href="javascript:void(0)"&gt;Sección 1&lt;/a&gt; |</mark>
+            <mark>&lt;a href="javascript:void(0)"&gt;Sección 2&lt;/a&gt;</mark>
+        <mark>&lt;/nav&gt;</mark>
+        &lt;p&gt;Contenido de la página.&lt;/p&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Ejemplo &lt;nav&gt;</title>
+                </head>
+                <body>
+                    <nav>
+                        <a href='javascript:void(0)'>Inicio</a> |
+                        <a href='javascript:void(0)'>Sección 1</a> |
+                        <a href='javascript:void(0)'>Sección 2</a>
+                    </nav>
+                    <p>Contenido de la página.</p>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>

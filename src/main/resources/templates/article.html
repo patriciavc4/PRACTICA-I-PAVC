@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;article&gt;</title>
+</head>
+<body>
+    <h1><code>&lt;article&gt;</code></h1>
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/section'">Anterior</button>
+        <button onclick="location.href='/nav'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+    <p>
+        La etiqueta <strong>&lt;article&gt;</strong> representa un contenido independiente dentro de un documento,
+        como un artículo, publicación o entrada de blog.
+    </p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+       &lt;meta charset="UTF-8"&gt;
+       &lt;title&gt;Ejemplo de article&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+       <mark>&lt;article&gt;</mark>
+           <mark>&lt;h2&gt;HTML: Lenguaje de etiquetas de hipertexto&lt;/h2&gt;</mark>
+           <mark>&lt;p&gt;HTML (HyperText Markup Language) es el lenguaje de marcado principal para crear páginas web.</mark>
+           <mark>Permite estructurar contenido como texto, imágenes y enlaces.&lt;/p&gt;</mark>
+           <mark>&lt;a href='https://developer.mozilla.org/es/docs/Web/HTML' target='_blank'&gt;Visitar MDN HTML&lt;/a&gt;</mark>
+       <mark>&lt;/article&gt;</mark>
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+
+    <div>
+        <iframe width="400" height="200"
+                srcdoc="
+                    <!DOCTYPE html>
+                    <html>
+                    <head>
+                        <title>Ejemplo &lt;article&gt;</title>
+                    </head>
+                    <body>
+                        <article>
+                            <h2>HTML: Lenguaje de etiquetas de hipertexto</h2>
+                            <p>HTML (HyperText Markup Language) es el lenguaje de marcado principal para crear páginas web.
+                            Permite estructurar contenido como texto, imágenes y enlaces.</p>
+                            <a href='https://developer.mozilla.org/es/docs/Web/HTML' target='_blank'>Visitar MDN HTML</a>
+                        </article>
+                    </body>
+                    </html>">
+        </iframe>
+    </div>
+</body>
+</html>

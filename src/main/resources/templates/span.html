@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>&lt;span&gt;</title>
+</head>
+<body>
+
+    <h1><code>&lt;span&gt;</code></h1>
+
+    <nav>
+        <button onclick="location.href='/'">Inicio</button>
+        <button onclick="location.href='/h1h6'">Anterior</button>
+        <button onclick="location.href='/strong'">Siguiente</button>
+    </nav>
+
+    <h3>Descripción</h3>
+
+    <p>La etiqueta <strong>&lt;span&gt;</strong> se utiliza para agrupar o aplicar estilos
+        a una pequeña parte del texto dentro de un documento HTML. Es un elemento en línea
+        que permite modificar solo una parte específica del contenido.</p>
+
+    <h3>Sintaxis y Código</h3>
+
+    <pre><code>
+    &lt;!DOCTYPE html&gt;
+    &lt;html lang="es"&gt;
+    &lt;head&gt;
+        &lt;title&gt;Ejemplo de span&lt;/title&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;p&gt;
+        Este es un texto de ejemplo donde se utiliza
+        <mark>&lt;span style="color:red;"&gt;span&lt;/span&gt;</mark>
+        dentro del contenido.
+        &lt;/p&gt;
+    &lt;/body&gt;
+    &lt;/html&gt;
+    </code></pre>
+
+    <h3>Ejemplo Renderizado</h3>
+    <div>
+        <iframe width="400" height="150"
+                srcdoc="
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Ejemplo de span</title>
+                </head>
+                <body>
+                    <p>
+                    Este es un texto de ejemplo donde see utiliza
+                    <span style='color:red;'>span</span>
+                    dentro del contenido.
+                    </p>
+                </body>
+                </html>">
+        </iframe>
+    </div>
+</body>
+</html>
